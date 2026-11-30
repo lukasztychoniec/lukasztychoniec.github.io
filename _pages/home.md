@@ -19,7 +19,7 @@ permalink: /
 
 ### About me
 
-I am an astrophysicist studying the earliest stages of star and planet formation with ALMA and JWST. My recent JOYS work examines protostellar jets and the launching and destruction of dust, while Y-Disk aims to reveal the physical and chemical conditions in disks at the onset of planet formation.
+I am an astrophysicist studying the earliest stages of star and planet formation with ALMA and JWST. My recent work within the JOYS collaboration examines protostellar jets and the launching and destruction of dust, while my Y-Disk program aims to reveal the physical and chemical conditions in disks at the onset of planet formation.
 
 <div class="callout callout-success" markdown="0">
 <div class="callout-title"><i class="fa-solid fa-award callout-icon"></i> Contributed talk about first results from Y-Disks collaboration at Discs on the Exe conference.</div>

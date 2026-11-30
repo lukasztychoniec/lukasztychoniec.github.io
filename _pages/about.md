@@ -31,12 +31,6 @@ permalink: /about/
 </div>
 </div>
 
-<div class="section-card">
-<h3>Current work</h3>
-<p>I study how young stars assemble and disperse their surroundings using JWST and ALMA. My recent work in the JOYS program focuses on protostellar winds and jets, including observations showing how dust is launched and destroyed in the BHR71-IRS1 system.</p>
-<p>Through the Y-Disk program, I investigate disks at the onset of planet formation. The goal is to characterize their physical and chemical conditions and connect the earliest stages of disk evolution to the material available to forming planets.</p>
-</div>
-
 {% if site.data.grants %}
 <div class="section-card">
 <h3>Grants</h3>
